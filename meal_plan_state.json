@@ -1,6 +1,11 @@
 {
-  "last_generated_week": "2026-W48",
+  "last_generated_week": "2026-W49",
   "last_lunch_ids": [
+    "quick_chicken_curry_pot",
+    "quick_white_bean_bacon_soup",
+    "karaage_chicken_rice",
+    "kimchi_fried_rice_chicken",
+    "sabich_chicken_bowl",
     "poulet_provencale",
     "quick_tikka_bowl",
     "iskender_kebab_style",
@@ -35,29 +40,29 @@
     "quick_kidney_bean_chili",
     "fatteh_chicken_bowl",
     "greek_pastitsio",
-    "pad_krapao_chicken",
-    "patlican_musakka",
-    "quick_chicken_tomato_pot",
-    "hunkar_begendi",
-    "koshari_egyptian",
-    "lomo_saltado_peru"
+    "pad_krapao_chicken"
   ],
   "generator_version": "variants-v6",
   "last_dessert_ids": [
+    "pumpkin_yogurt_cake",
     "light_carrot_cake",
     "lemon_poppy_seed_cake",
     "date_nut_energy_balls",
     "coconut_rice_pudding_pineapple",
     "chia_mango_pudding",
     "berry_chia_jam_tart",
-    "baked_apple_walnut",
-    "apple_cinnamon_oat_cake"
+    "baked_apple_walnut"
   ],
   "variants": {
     "standard": {
-      "last_generated_week": "2026-W48",
+      "last_generated_week": "2026-W49",
       "generator_version": "variants-v6",
       "last_lunch_ids": [
+        "quick_chicken_curry_pot",
+        "quick_white_bean_bacon_soup",
+        "karaage_chicken_rice",
+        "kimchi_fried_rice_chicken",
+        "sabich_chicken_bowl",
         "poulet_provencale",
         "quick_tikka_bowl",
         "iskender_kebab_style",
@@ -92,28 +97,28 @@
         "quick_kidney_bean_chili",
         "fatteh_chicken_bowl",
         "greek_pastitsio",
-        "pad_krapao_chicken",
-        "patlican_musakka",
-        "quick_chicken_tomato_pot",
-        "hunkar_begendi",
-        "koshari_egyptian",
-        "lomo_saltado_peru"
+        "pad_krapao_chicken"
       ],
       "last_dessert_ids": [
+        "pumpkin_yogurt_cake",
         "light_carrot_cake",
         "lemon_poppy_seed_cake",
         "date_nut_energy_balls",
         "coconut_rice_pudding_pineapple",
         "chia_mango_pudding",
         "berry_chia_jam_tart",
-        "baked_apple_walnut",
-        "apple_cinnamon_oat_cake"
+        "baked_apple_walnut"
       ]
     },
     "gesund": {
-      "last_generated_week": "2026-W48",
+      "last_generated_week": "2026-W49",
       "generator_version": "variants-v6",
       "last_lunch_ids": [
+        "thai_green_curry_tofu",
+        "vietnamese_lemongrass_chicken",
+        "turkey_corn_zucchini_rice",
+        "turkey_mushroom_orzo_skillet",
+        "white_bean_pea_polenta",
         "tegamaccio_fish_stew",
         "turkish_lentil_bulgur_pot",
         "souvlaki_chicken_bowl",
@@ -148,28 +153,28 @@
         "turkey_quinoa_tomato_bake",
         "quick_lentil_pasta_carrot",
         "spinach_millet_chickpeas",
-        "turkey_pea_rice_pan",
-        "rajma_curry",
-        "turkey_cauliflower_bulgur_pot",
-        "quick_pho_bowl",
-        "spinach_broccoli_couscous_chicken",
-        "spinach_chickpea_risoni"
+        "turkey_pea_rice_pan"
       ],
       "last_dessert_ids": [
+        "light_carrot_cake",
         "lemon_poppy_seed_cake",
         "date_nut_energy_balls",
         "coconut_rice_pudding_pineapple",
         "chia_mango_pudding",
         "berry_chia_jam_tart",
         "baked_apple_walnut",
-        "apple_cinnamon_oat_cake",
-        "yogurt_lemon_cake"
+        "apple_cinnamon_oat_cake"
       ]
     },
     "schnell": {
-      "last_generated_week": "2026-W48",
+      "last_generated_week": "2026-W49",
       "generator_version": "variants-v6",
       "last_lunch_ids": [
+        "mild_bulgur_corn_bean_pot",
+        "mild_chickpea_rice_bake",
+        "tunisian_shakshuka_chicken",
+        "turkish_manti_style_pasta",
+        "zhug_chicken_rice",
         "lentil_couscous_veg_pan",
         "lentil_pumpkin_orzo_pot",
         "tomato_lentil_polenta_chicken",
@@ -204,22 +209,17 @@
         "white_bean_spinach_couscous",
         "quinoa_chicken_veg_pan",
         "turkey_corn_zucchini_rice",
-        "vietnamese_wok_chicken_noodles",
-        "quick_sweet_potato_lentil_dal",
-        "white_bean_carrot_quinoa_stew",
-        "rice_noodle_veggie_chicken",
-        "turkey_broccoli_rice_pan",
-        "veggie_fried_rice_chicken"
+        "vietnamese_wok_chicken_noodles"
       ],
       "last_dessert_ids": [
+        "lemon_poppy_seed_cake",
         "date_nut_energy_balls",
         "coconut_rice_pudding_pineapple",
         "chia_mango_pudding",
         "berry_chia_jam_tart",
         "baked_apple_walnut",
         "apple_cinnamon_oat_cake",
-        "yogurt_lemon_cake",
-        "strawberry_rhubarb_crumble"
+        "yogurt_lemon_cake"
       ]
     }
   }
